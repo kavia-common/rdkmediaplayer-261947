@@ -22,6 +22,7 @@
 #include "vlCCConstants.h"
 #include <map>
 #include <vector>
+#include <string>
 
 class ClosedCaptions
 {
